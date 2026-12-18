@@ -1,0 +1,8 @@
+prime cutoff 16384 prime count 1900
+mesh [0.025000000000000000000000000000000000000 +/- 1.66e-40] last node 40
+strip discretization error <= [2.22007606324e-13 +/- 2.10e-25]
+node tail <= [4.27832465524e-20 +/- 4.75e-32]
+constant with truncated Euler product [0.0102764733661 +/- 4.05e-14]
+C1 lower endpoint bound [0.0102575500223 +/- 2.84e-14]
+C1 upper endpoint bound [0.0102954141435 +/- 3.25e-14]
+C1 in (0.01025,0.01030). The relative one-sided limsup exceeds 1.714.

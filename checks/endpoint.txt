@@ -1,0 +1,10 @@
+python-flint 0.9.0 working bits 160
+gamma [14.13472514173469379045725 +/- 1.99e-24] amplitude [0.1564528692188251748133871 +/- 4.19e-26]
+gamma [21.02203963877155499262848 +/- 4.07e-25] amplitude [0.01719814350235335871135240 +/- 3.22e-27]
+gamma [25.01085758014568876321379 +/- 9.93e-25] amplitude [0.0006172044622246444802974816 +/- 1.04e-29]
+Second/first [0.1099253953489271894253 +/- 1.23e-23]
+Nonunit differences (up to sign) 75124
+All differences distinct from 0 and all extra zeta values exclude 0.
+Lower bound for tested zeta magnitudes: [2.01075026429e-6 +/- 4.05e-18]
+Grid constant: [0.17403546068596727101725168 +/- 3.60e-27]
+Certified comparison: grid constant > 0.17403.
