@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the Version 2 preprint below."
+title: "Arithmetic Matrix Energy: Version 2 reproducibility files"
+authors:
+  - given-names: "Hau"
+    family-names: "Rava"
+version: "2"
+repository-code: "https://github.com/HauRava/arithmetic-matrix-energy"
+keywords:
+  - "Riemann hypothesis equivalence"
+  - "arithmetic matrix energy"
+  - "reduced denominators"
+  - "one-sided bounds"
+  - "sparse sampling"
+preferred-citation:
+  type: unpublished
+  title: "Arithmetic Matrix Energy and the Riemann Hypothesis: Reduced denominators and sharp one-sided bounds"
+  authors:
+    - given-names: "Hau"
+      family-names: "Rava"
+  year: 2026
+  month: 12
+  version: "2"
+  notes: "Version 2 preprint, 18 December 2026."
+  url: "https://github.com/HauRava/arithmetic-matrix-energy/blob/main/Arithmetic_Matrix_Energy_V2.pdf"
