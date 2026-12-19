@@ -1,4 +1,4 @@
-# Arithmetic Matrix Energy and the Riemann Hypothesis
+# A One-Sided Bound Equivalent to the Riemann Hypothesis: Arithmetic Matrix Energy and Reduced Denominators
 
 Hau Rava · Version 2 · 18 December 2026
 
