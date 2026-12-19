@@ -2,7 +2,7 @@
 
 Hau Rava · Version 2 · 18 December 2026
 
-This repository contains the six Python verification scripts and their recorded outputs in `checks/` for the [Version 2 preprint on Zenodo](https://doi.org/10.5281/zenodo.25395136). The PDF and manuscript source remain on Zenodo.
+This repository contains the six Python verification scripts and their recorded outputs in `checks/` for the [Version 2 preprint on Zenodo](https://doi.org/10.5281/zenodo.25395136). [Read the Version 2 PDF here](Arithmetic_Matrix_Energy_V2.pdf). The LaTeX source remains on Zenodo.
 
 ## Reading the paper
 
